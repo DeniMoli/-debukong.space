@@ -7,7 +7,7 @@ img { max-width: 100%; height: auto; display: block; }
 .wrap { max-width: 1080px; margin: 0 auto; padding: 0 22px; }
 
 /* top bar */
-.top { display: flex; align-items: center; justify-content: space-between; padding: 18px 0; }
+.top { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-top: 18px; padding-bottom: 18px; }
 .brand { display: flex; align-items: center; gap: 12px; font-weight: 800; font-size: 19px; color: var(--ink); text-decoration: none; }
 .brand img { width: 40px; height: 40px; border-radius: 10px; }
 .top nav a { color: var(--dim); text-decoration: none; margin-left: 22px; font-size: 15px; }
@@ -15,15 +15,17 @@ img { max-width: 100%; height: auto; display: block; }
 
 /* hero: the two worlds meet in the middle */
 .hero { position: relative; overflow: hidden; background: linear-gradient(100deg, #5b1d57 0%, #2a1247 48%, #1a0c2c 52%, #3b0f12 100%); border-bottom: 1px solid var(--line); }
-.hero .wrap { display: grid; grid-template-columns: 1.05fr 1fr; gap: 40px; align-items: center; padding-top: 12px; padding-bottom: 64px; }
-.hero h1 { font-size: clamp(40px, 6.4vw, 72px); line-height: 1.02; margin: 18px 0 14px; letter-spacing: -0.02em; font-weight: 900; }
+.hero-in { display: grid; grid-template-columns: 1.05fr 1fr; gap: 40px; align-items: center; padding-top: 20px; padding-bottom: 72px; }
+.logo { width: min(360px, 100%); margin: 0 0 6px -10px; filter: drop-shadow(0 12px 22px rgba(0, 0, 0, 0.45)); }
+.hero h1 { font-size: clamp(34px, 5.2vw, 60px); line-height: 1.04; margin: 10px 0 16px; letter-spacing: -0.02em; font-weight: 900; }
 .hero h1 .cute { color: var(--cute); }
 .hero h1 .brutal { color: var(--brutal); }
 .hero p.lead { font-size: 20px; color: var(--dim); max-width: 30em; margin: 0 0 26px; }
 .badge { display: inline-flex; flex-direction: column; padding: 12px 22px; border-radius: 14px; background: #fff; color: #17102a; text-decoration: none; font-weight: 800; font-size: 19px; line-height: 1.15; }
 .badge small { font-weight: 600; font-size: 12px; opacity: 0.7; }
-.badge.off { background: transparent; color: var(--dim); border: 1px solid var(--line); margin-left: 10px; }
-.note { color: var(--dim); font-size: 14px; margin-top: 14px; }
+.badge.off { background: transparent; color: var(--dim); border: 1px solid var(--line); }
+.badges { display: flex; flex-wrap: wrap; gap: 10px; }
+.note { color: var(--dim); font-size: 14px; margin: 16px 0 0; }
 .phones { position: relative; height: 600px; }
 .phone { position: absolute; width: 270px; border-radius: 30px; border: 6px solid #0c0616; box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55); overflow: hidden; background: #000; }
 .phone img { width: 100%; height: auto; }
@@ -32,6 +34,7 @@ img { max-width: 100%; height: auto; display: block; }
 
 /* sections */
 section { padding: 72px 0; }
+section.next { padding-top: 0; }
 h2 { font-size: clamp(28px, 4vw, 40px); line-height: 1.1; margin: 0 0 12px; letter-spacing: -0.01em; }
 .sub { color: var(--dim); max-width: 40em; margin: 0 0 36px; }
 .worlds { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
@@ -64,14 +67,29 @@ footer a { color: var(--dim); }
 .doc th { background: var(--panel); }
 
 @media (max-width: 860px) {
-  .hero .wrap { grid-template-columns: 1fr; padding-bottom: 40px; }
-  .phones { height: 400px; max-width: 380px; margin: 0 auto; width: 100%; }
+  .wrap { padding: 0 20px; }
+  .top { padding-top: 14px; padding-bottom: 14px; }
+  .brand { font-size: 17px; gap: 10px; }
+  .brand img { width: 36px; height: 36px; }
+  .top nav a { margin-left: 16px; font-size: 14px; }
+  .top nav a.wide { display: none; }
+  .hero-in { grid-template-columns: 1fr; gap: 28px; padding-top: 8px; padding-bottom: 48px; }
+  .pitch { text-align: center; }
+  .logo { width: min(300px, 82%); margin: 0 auto 4px; }
+  .hero p.lead { font-size: 18px; margin: 0 auto 24px; }
+  .badges { justify-content: center; }
+  .phones { height: 375px; max-width: 380px; margin: 0 auto; width: 100%; }
   .phone { width: 180px; border-width: 5px; border-radius: 24px; }
   .phone.a { left: 0; top: 10px; }
   .phone.b { right: 0; top: 50px; }
-  .worlds, .grid { grid-template-columns: 1fr; }
-  .shots { grid-template-columns: repeat(2, 1fr); }
-  .top nav a { margin-left: 14px; }
+  section { padding: 52px 0; }
+  .sub { margin-bottom: 26px; }
+  .worlds, .grid { grid-template-columns: 1fr; gap: 14px; }
+  .world { padding: 22px; }
+  .card { padding: 20px; }
+  .shots { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+  footer .wrap { flex-direction: column; }
+  .doc { padding-bottom: 52px; }
   .doc table, .doc tbody, .doc tr, .doc td { display: block; width: 100%; }
   .doc th { display: none; }
   .doc td { border-top: 0; }
