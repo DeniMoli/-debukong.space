@@ -18,7 +18,6 @@ The public site of Dual Dungeon. Plain static files, no build step: GitHub Pages
 3. Settings > Pages > Custom domain: `dualdungeon.debukong.space`, then tick "Enforce HTTPS" once the certificate is issued.
 4. At the domain registrar, point the domain at GitHub Pages:
    - `CNAME` record: name `dualdungeon`, value `denimoli.github.io.`
-   - `CNAME` record for `www`: `<github-login>.github.io`
 
 ## Keeping it true
 
