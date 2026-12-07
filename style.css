@@ -3,7 +3,7 @@
 html { scroll-behavior: smooth; }
 body { margin: 0; font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; color: var(--ink); background: var(--bg); }
 a { color: #ffb3d6; }
-img { max-width: 100%; display: block; }
+img { max-width: 100%; height: auto; display: block; }
 .wrap { max-width: 1080px; margin: 0 auto; padding: 0 22px; }
 
 /* top bar */
@@ -24,9 +24,9 @@ img { max-width: 100%; display: block; }
 .badge small { font-weight: 600; font-size: 12px; opacity: 0.7; }
 .badge.off { background: transparent; color: var(--dim); border: 1px solid var(--line); margin-left: 10px; }
 .note { color: var(--dim); font-size: 14px; margin-top: 14px; }
-.phones { position: relative; height: 560px; }
+.phones { position: relative; height: 600px; }
 .phone { position: absolute; width: 270px; border-radius: 30px; border: 6px solid #0c0616; box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55); overflow: hidden; background: #000; }
-.phone img { width: 100%; aspect-ratio: 9 / 16; object-fit: cover; }
+.phone img { width: 100%; height: auto; }
 .phone.a { left: 4%; top: 30px; transform: rotate(-5deg); }
 .phone.b { right: 2%; top: 70px; transform: rotate(5deg); }
 
@@ -48,7 +48,7 @@ h2 { font-size: clamp(28px, 4vw, 40px); line-height: 1.1; margin: 0 0 12px; lett
 .card h3 { margin: 0 0 6px; font-size: 19px; }
 .card p { margin: 0; color: var(--dim); font-size: 16px; }
 .shots { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
-.shots img { border-radius: 18px; border: 1px solid var(--line); aspect-ratio: 9 / 16; object-fit: cover; width: 100%; }
+.shots img { border-radius: 18px; border: 1px solid var(--line); width: 100%; height: auto; }
 
 /* footer and text pages */
 footer { border-top: 1px solid var(--line); padding: 30px 0 48px; color: var(--dim); font-size: 15px; }
@@ -65,8 +65,10 @@ footer a { color: var(--dim); }
 
 @media (max-width: 860px) {
   .hero .wrap { grid-template-columns: 1fr; padding-bottom: 40px; }
-  .phones { height: 430px; max-width: 420px; margin: 0 auto; width: 100%; }
-  .phone { width: 210px; }
+  .phones { height: 400px; max-width: 380px; margin: 0 auto; width: 100%; }
+  .phone { width: 180px; border-width: 5px; border-radius: 24px; }
+  .phone.a { left: 0; top: 10px; }
+  .phone.b { right: 0; top: 50px; }
   .worlds, .grid { grid-template-columns: 1fr; }
   .shots { grid-template-columns: repeat(2, 1fr); }
   .top nav a { margin-left: 14px; }
