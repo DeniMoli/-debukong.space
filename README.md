@@ -13,8 +13,8 @@ The public site of Dual Dungeon. Plain static files, no build step: GitHub Pages
 
 ## Publishing
 
-1. Create a repository on GitHub and push this folder to its `main` branch.
-2. Repository Settings > Pages > Source: "Deploy from a branch", branch `main`, folder `/ (root)`.
+1. Create a repository on GitHub and push this folder to its `master` branch.
+2. Repository Settings > Pages > Source: "Deploy from a branch", branch `master`, folder `/ (root)`.
 3. Settings > Pages > Custom domain: `debukong.space`, then tick "Enforce HTTPS" once the certificate is issued.
 4. At the domain registrar, point the domain at GitHub Pages:
    - `A` records for `debukong.space`: `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
