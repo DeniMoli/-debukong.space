@@ -1,11 +1,13 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-mode="cute">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script>try{document.documentElement.setAttribute('data-mode',localStorage.getItem('dd-mode')==='brutal'?'brutal':'cute')}catch(e){}</script>
 <link rel="icon" type="image/png" sizes="64x64" href="/favicon.png">
 <link rel="icon" type="image/png" sizes="192x192" href="/img/icon-192.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/fonts/lilita-one.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/style.css">
 <title>Dual Dungeon — one hero, two worlds</title>
 <meta name="description" content="Dual Dungeon is an idle dungeon crawler for your phone. Fight through a candy-coloured world and its brutal twin, collect gear, raise pets and beat the bosses.">
@@ -20,38 +22,47 @@
 <body>
 <div class="hero">
 <header class="wrap top">
-  <a class="brand" href="/"><img src="/img/icon-96.png" alt="" width="40" height="40">Dual Dungeon</a>
-  <nav><a class="wide" href="/#worlds">Worlds</a><a class="wide" href="/#features">Features</a><a href="/support.html">Support</a></nav>
+  <a class="brand" href="/"><img src="/img/icon-96.png" alt="" width="40" height="40"><span>Dual Dungeon</span></a>
+  <nav><div class="switch" role="group" aria-label="World"><button type="button" data-set-mode="cute" aria-pressed="true">Cute</button><button type="button" data-set-mode="brutal" aria-pressed="false">Brutal</button></div><a href="/support.html">Support</a></nav>
 </header>
 <div class="wrap hero-in">
   <div class="pitch">
     <img class="logo" src="/img/logo.webp" alt="Dual Dungeon" width="720" height="546">
     <h1>One hero.<br><span class="cute">Cute</span> world.<br><span class="brutal">Brutal</span> world.</h1>
-    <p class="lead">Dual Dungeon is an idle dungeon crawler you play with one thumb. Clear floors in a candy kingdom, then flip the switch and fight through its dark twin.</p>
-    <div class="badges"><span class="badge"><small>Coming soon to the</small>App Store</span><span class="badge off"><small>Later on</small>Google Play</span></div>
+    <p class="lead">An idle dungeon crawler you play with one thumb. Clear floors in a candy kingdom, then flip the switch and fight through its dark twin.</p>
+    <div class="badges"><span class="gbtn"><small>Coming soon to the</small>App Store</span><span class="gbtn ghost"><small>Later on</small>Google Play</span></div>
     <p class="note">Free to play. Ads are optional and always give a reward.</p>
   </div>
-  <div class="phones">
-    <div class="phone a"><img src="/img/lobby-cute.jpg" alt="The cute world: Hamster Knight in the lobby" width="720" height="1280"></div>
-    <div class="phone b"><img src="/img/lobby-brutal.jpg" alt="The brutal world: Cyber Ninja in the lobby" width="720" height="1280"></div>
+  <div class="stage">
+    <div class="phone"><img class="cute-only" src="/img/lobby-cute.jpg" alt="The cute world: the lobby" width="720" height="1280"><img class="brutal-only" src="/img/lobby-brutal.jpg" alt="The brutal world: the lobby" width="720" height="1280"></div>
+    <img class="cute-only champ" src="/img/art/hero-warrior-cute.webp" alt="Hamster Knight" width="617" height="560"><img class="brutal-only champ" src="/img/art/hero-rogue-brutal.webp" alt="Cyber Ninja" width="631" height="560">
+    <img class="cute-only buddy" src="/img/art/pet-fairy-cute.webp" alt="" width="336" height="300"><img class="brutal-only buddy" src="/img/art/pet-slime-brutal.webp" alt="" width="323" height="300">
   </div>
 </div>
 </div>
 
 <section id="worlds"><div class="wrap">
   <h2>Two worlds, one save</h2>
-  <p class="sub">Each world has its own heroes' looks, enemies, music, gear and currency. Progress in one never blocks the other, so you can switch whenever the mood changes.</p>
+  <p class="sub">Each world has its own heroes' looks, enemies, music, gear and currency. Progress in one never blocks the other, so you can switch whenever the mood changes. Try it: this page switches too.</p>
   <div class="worlds">
-    <div class="world c">
-      <h3>Cute</h3>
-      <p>Sprinkles, toys and clouds. Do not let the colours fool you: the bosses hit hard.</p>
-      <ul><li>Candy Meadows</li><li>Toy Factory</li><li>Cloud Kingdom</li></ul>
-    </div>
-    <div class="world b">
-      <h3>Brutal</h3>
-      <p>Crypts, lava and neon. The same rules, a much worse neighbourhood.</p>
-      <ul><li>Forgotten Crypt</li><li>Magma Caverns</li><li>Cyber Void</li></ul>
-    </div>
+    <button type="button" class="world c" data-set-mode="cute" aria-pressed="true">
+      <img src="/img/art/portal-cute.webp" alt="" width="294" height="300" loading="lazy">
+      <span><b>Cute</b><em>Sprinkles, toys and clouds. Do not let the colours fool you: the bosses hit hard.</em><i>Candy Meadows · Toy Factory · Cloud Kingdom</i></span>
+    </button>
+    <button type="button" class="world b" data-set-mode="brutal" aria-pressed="false">
+      <img src="/img/art/portal-brutal.webp" alt="" width="281" height="300" loading="lazy">
+      <span><b>Brutal</b><em>Crypts, lava and neon. The same rules, a much worse neighbourhood.</em><i>Forgotten Crypt · Magma Caverns · Cyber Void</i></span>
+    </button>
+  </div>
+</div></section>
+
+<section id="heroes" class="next"><div class="wrap">
+  <h2>Pick your hero</h2>
+  <p class="sub">Three classes, each with a second face in the other world.</p>
+  <div class="heroes">
+    <div class="hero-card"><img class="cute-only" src="/img/art/hero-warrior-cute.webp" alt="Hamster Knight" width="617" height="560" loading="lazy"><img class="brutal-only" src="/img/art/hero-warrior-brutal.webp" alt="Iron Paladin" width="615" height="560" loading="lazy"><h3 class="cute-only">Hamster Knight</h3><h3 class="brutal-only">Iron Paladin</h3><p>Warrior · Tank</p></div>
+    <div class="hero-card"><img class="cute-only" src="/img/art/hero-mage-cute.webp" alt="Candy Cat Wizard" width="626" height="560" loading="lazy"><img class="brutal-only" src="/img/art/hero-mage-brutal.webp" alt="Shadow Necromancer" width="612" height="560" loading="lazy"><h3 class="cute-only">Candy Cat Wizard</h3><h3 class="brutal-only">Shadow Necromancer</h3><p>Mage · Burst</p></div>
+    <div class="hero-card"><img class="cute-only" src="/img/art/hero-rogue-cute.webp" alt="Slingshot Raccoon" width="578" height="560" loading="lazy"><img class="brutal-only" src="/img/art/hero-rogue-brutal.webp" alt="Cyber Ninja" width="631" height="560" loading="lazy"><h3 class="cute-only">Slingshot Raccoon</h3><h3 class="brutal-only">Cyber Ninja</h3><p>Rogue · Speed</p></div>
   </div>
 </div></section>
 
@@ -59,12 +70,22 @@
   <h2>What you do in it</h2>
   <p class="sub">Battles play themselves; the decisions are yours.</p>
   <div class="grid">
-    <div class="card"><h3>Three heroes</h3><p>Warrior, Mage and Rogue, each with a passive skill and an ultimate. Their look changes as they grow stronger.</p></div>
-    <div class="card"><h3>Time your ultimate</h3><p>When a boss winds up its heavy attack, a well-timed ultimate interrupts it. Miss the moment and you will feel it.</p></div>
-    <div class="card"><h3>Loot and merging</h3><p>Every victory drops a chest. Equip the best gear, merge three items into a rarer one, sell the rest.</p></div>
-    <div class="card"><h3>Pets</h3><p>A slime, a fairy and a dragon fight beside you. Feed them treats and they evolve.</p></div>
-    <div class="card"><h3>Daily scratch cards</h3><p>Three cards every day, one of them hides the top prize. The cards get better through the week.</p></div>
-    <div class="card"><h3>Earns while you are away</h3><p>Your hero keeps fighting for up to eight hours while the game is closed. Come back and collect.</p></div>
+    <div class="card"><div class="pic"><img class="cute-only" src="/img/art/weapon-cute.webp" alt="" width="120" height="120" loading="lazy"><img class="brutal-only" src="/img/art/weapon-brutal.webp" alt="" width="120" height="120" loading="lazy"></div><div><h3>Three heroes</h3><p>Warrior, Mage and Rogue, each with a passive skill and an ultimate. Their look changes as they grow stronger.</p></div></div>
+    <div class="card"><div class="pic"><img class="cute-only" src="/img/art/ult-cute.webp" alt="" width="120" height="120" loading="lazy"><img class="brutal-only" src="/img/art/ult-brutal.webp" alt="" width="120" height="120" loading="lazy"></div><div><h3>Time your ultimate</h3><p>When a boss winds up its heavy attack, a well-timed ultimate interrupts it. Miss the moment and you will feel it.</p></div></div>
+    <div class="card"><div class="pic"><img class="cute-only" src="/img/art/chest-cute.webp" alt="" width="120" height="120" loading="lazy"><img class="brutal-only" src="/img/art/chest-brutal.webp" alt="" width="120" height="120" loading="lazy"></div><div><h3>Loot and merging</h3><p>Every victory drops a chest. Equip the best gear, merge three items into a rarer one, sell the rest.</p></div></div>
+    <div class="card"><div class="pic"><img class="cute-only" src="/img/art/pet-dragon-cute.webp" alt="" width="120" height="120" loading="lazy"><img class="brutal-only" src="/img/art/pet-dragon-brutal.webp" alt="" width="120" height="120" loading="lazy"></div><div><h3>Pets</h3><p>A slime, a fairy and a dragon fight beside you. Feed them treats and they evolve.</p></div></div>
+    <div class="card"><div class="pic"><img src="/img/art/scratch.webp" alt="" width="203" height="120" loading="lazy"></div><div><h3>Daily scratch cards</h3><p>Three cards every day, one of them hides the top prize. The cards get better through the week.</p></div></div>
+    <div class="card"><div class="pic"><img src="/img/art/coin.webp" alt="" width="120" height="120" loading="lazy"></div><div><h3>Earns while you are away</h3><p>Your hero keeps fighting for up to eight hours while the game is closed. Come back and collect.</p></div></div>
+  </div>
+</div></section>
+
+<section id="bosses" class="next"><div class="wrap">
+  <h2>Someone is waiting at the end</h2>
+  <p class="sub">Every biome ends with a boss. Watch for the wind-up.</p>
+  <div class="bosses">
+    <div class="boss"><img class="cute-only" src="/img/art/boss-cute-1.webp" alt="Teddy King" width="399" height="400" loading="lazy"><img class="brutal-only" src="/img/art/boss-brutal-1.webp" alt="Tomb Guardian" width="404" height="400" loading="lazy"><h3 class="cute-only">Teddy King</h3><p class="cute-only">Candy Meadows</p><h3 class="brutal-only">Tomb Guardian</h3><p class="brutal-only">Forgotten Crypt</p></div>
+    <div class="boss"><img class="cute-only" src="/img/art/boss-cute-2.webp" alt="Brick King" width="441" height="400" loading="lazy"><img class="brutal-only" src="/img/art/boss-brutal-2.webp" alt="Magma Dragon King" width="438" height="400" loading="lazy"><h3 class="cute-only">Brick King</h3><p class="cute-only">Toy Factory</p><h3 class="brutal-only">Magma Dragon King</h3><p class="brutal-only">Magma Caverns</p></div>
+    <div class="boss"><img class="cute-only" src="/img/art/boss-cute-3.webp" alt="Unicorn King" width="438" height="400" loading="lazy"><img class="brutal-only" src="/img/art/boss-brutal-3.webp" alt="Void Emperor" width="437" height="400" loading="lazy"><h3 class="cute-only">Unicorn King</h3><p class="cute-only">Cloud Kingdom</p><h3 class="brutal-only">Void Emperor</h3><p class="brutal-only">Cyber Void</p></div>
   </div>
 </div></section>
 
@@ -72,10 +93,12 @@
   <h2>Screenshots</h2>
   <p class="sub">Taken from the game as it is today.</p>
   <div class="shots">
-    <img src="/img/battle-cute.jpg" alt="A battle in the Toy Factory" width="720" height="1280" loading="lazy">
-    <img src="/img/boss-cute.jpg" alt="The Brick King boss" width="720" height="1280" loading="lazy">
-    <img src="/img/battle-brutal.jpg" alt="A battle in the Magma Caverns" width="720" height="1280" loading="lazy">
-    <img src="/img/boss-brutal.jpg" alt="The Magma Dragon King boss" width="720" height="1280" loading="lazy">
+    <img class="cute-only" src="/img/lobby-cute.jpg" alt="The cute world: the lobby" width="720" height="1280" loading="lazy">
+    <img class="cute-only" src="/img/battle-cute.jpg" alt="A battle in the Toy Factory" width="720" height="1280" loading="lazy">
+    <img class="cute-only" src="/img/boss-cute.jpg" alt="The Brick King boss" width="720" height="1280" loading="lazy">
+    <img class="brutal-only" src="/img/lobby-brutal.jpg" alt="The brutal world: the lobby" width="720" height="1280" loading="lazy">
+    <img class="brutal-only" src="/img/battle-brutal.jpg" alt="A battle in the Magma Caverns" width="720" height="1280" loading="lazy">
+    <img class="brutal-only" src="/img/boss-brutal.jpg" alt="The Magma Dragon King boss" width="720" height="1280" loading="lazy">
   </div>
 </div></section>
 
@@ -83,5 +106,6 @@
   <span>&copy; 2026 Denis Buchkov. Dual Dungeon.</span>
   <span><a href="/privacy.html">Privacy Policy</a> &nbsp;·&nbsp; <a href="/support.html">Support</a> &nbsp;·&nbsp; <a href="mailto:denibuchkov@gmail.com">denibuchkov@gmail.com</a></span>
 </div></footer>
+<script src="/mode.js"></script>
 </body>
 </html>
