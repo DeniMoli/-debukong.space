@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://debukong.space/sitemap.xml
