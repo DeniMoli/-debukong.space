@@ -1,4 +1,4 @@
-# debukong.space
+# dualdungeon.debukong.space
 
 The public site of Dual Dungeon. Plain static files, no build step: GitHub Pages serves this folder as it is.
 
@@ -15,9 +15,9 @@ The public site of Dual Dungeon. Plain static files, no build step: GitHub Pages
 
 1. Create a repository on GitHub and push this folder to its `master` branch.
 2. Repository Settings > Pages > Source: "Deploy from a branch", branch `master`, folder `/ (root)`.
-3. Settings > Pages > Custom domain: `debukong.space`, then tick "Enforce HTTPS" once the certificate is issued.
+3. Settings > Pages > Custom domain: `dualdungeon.debukong.space`, then tick "Enforce HTTPS" once the certificate is issued.
 4. At the domain registrar, point the domain at GitHub Pages:
-   - `A` records for `debukong.space`: `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
+   - `CNAME` record: name `dualdungeon`, value `denimoli.github.io.`
    - `CNAME` record for `www`: `<github-login>.github.io`
 
 ## Keeping it true
