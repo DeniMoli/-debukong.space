@@ -14,4 +14,7 @@
     apply(mode);
   });
   apply(root.getAttribute('data-mode') || 'cute');
+  // Copyright year in the footer follows the visitor's clock; the page's own text is the fallback.
+  var years = document.querySelectorAll('[data-year]');
+  for (var y = 0; y < years.length; y++) years[y].textContent = String(new Date().getFullYear());
 })();
