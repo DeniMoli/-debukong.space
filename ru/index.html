@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ru" data-mode="cute">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>try{document.documentElement.setAttribute('data-mode',localStorage.getItem('dd-mode')==='brutal'?'brutal':'cute')}catch(e){}</script>
+<link rel="icon" type="image/png" sizes="64x64" href="/favicon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/img/icon-192.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/fonts/lilita-one.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/rubik-800-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+<title>Dual Dungeon — один герой, два мира</title>
+<meta name="description" content="Dual Dungeon — idle-игра про подземелья для телефона. Пройдите конфетный мир и его суровый двойник, собирайте снаряжение, растите питомцев и побеждайте боссов.">
+<link rel="canonical" href="https://dualdungeon.debukong.space/ru/">
+<link rel="alternate" hreflang="en" href="https://dualdungeon.debukong.space/">
+<link rel="alternate" hreflang="ru" href="https://dualdungeon.debukong.space/ru/">
+<link rel="alternate" hreflang="x-default" href="https://dualdungeon.debukong.space/">
+<meta property="og:title" content="Dual Dungeon — один герой, два мира">
+<meta property="og:description" content="Idle-игра про подземелья: один мир милый, другой суровый. Скоро на iPhone.">
+<meta property="og:image" content="https://dualdungeon.debukong.space/img/card.jpg">
+<meta property="og:url" content="https://dualdungeon.debukong.space/ru/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<div class="hero">
+<header class="wrap top">
+  <a class="brand" href="/ru/"><img src="/img/icon-96.png" alt="" width="40" height="40"><span>Dual Dungeon</span></a>
+  <nav><div class="switch" role="group" aria-label="Мир"><button type="button" data-set-mode="cute" aria-pressed="true">Cute</button><button type="button" data-set-mode="brutal" aria-pressed="false">Brutal</button></div><a href="/ru/support.html">Поддержка</a><a href="/" lang="en" hreflang="en">English</a></nav>
+</header>
+<div class="wrap hero-in">
+  <div class="pitch">
+    <img class="logo" src="/img/logo.webp" alt="Dual Dungeon" width="720" height="546">
+    <h1>Один герой.<br>Мир <span class="cute">Cute</span>.<br>Мир <span class="brutal">Brutal</span>.</h1>
+    <p class="lead">Idle-игра про подземелья, в которую играют одним пальцем. Проходите этажи конфетного королевства, а потом щёлкните переключателем и пробивайтесь через его тёмного двойника.</p>
+    <div class="badges"><span class="gbtn"><small>Скоро в</small>App Store</span><span class="gbtn ghost"><small>Позже в</small>Google Play и RuStore</span></div>
+    <p class="note">Бесплатно. Реклама только по желанию и всегда с наградой.</p>
+  </div>
+  <div class="stage">
+    <div class="phone"><img class="cute-only" src="/img/lobby-cute.jpg" alt="Мир Cute: лобби" width="720" height="1280"><img class="brutal-only" src="/img/lobby-brutal.jpg" alt="Мир Brutal: лобби" width="720" height="1280"></div>
+    <img class="cute-only champ" src="/img/art/hero-warrior-cute.webp" alt="Hamster Knight" width="617" height="560"><img class="brutal-only champ" src="/img/art/hero-rogue-brutal.webp" alt="Cyber Ninja" width="631" height="560">
+    <img class="cute-only buddy" src="/img/art/pet-fairy-cute.webp" alt="" width="336" height="300"><img class="brutal-only buddy" src="/img/art/pet-slime-brutal.webp" alt="" width="323" height="300">
+  </div>
+</div>
+</div>
+
+<section id="worlds"><div class="wrap">
+  <h2>Два мира, одно сохранение</h2>
+  <p class="sub">В каждом мире свой облик героев, свои враги, музыка, снаряжение и валюта. Прогресс в одном не мешает другому, так что переключайтесь по настроению. Попробуйте: эта страница тоже переключается.</p>
+  <div class="worlds">
+    <button type="button" class="world c" data-set-mode="cute" aria-pressed="true">
+      <img src="/img/art/portal-cute.webp" alt="" width="294" height="300" loading="lazy">
+      <span><b>Cute</b><em>Посыпка, игрушки и облака. Пусть цвета вас не обманывают: боссы бьют больно.</em><i>Candy Meadows · Toy Factory · Cloud Kingdom</i></span>
+    </button>
+    <button type="button" class="world b" data-set-mode="brutal" aria-pressed="false">
+      <img src="/img/art/portal-brutal.webp" alt="" width="281" height="300" loading="lazy">
+      <span><b>Brutal</b><em>Склепы, лава и неон. Правила те же, район куда хуже.</em><i>Forgotten Crypt · Magma Caverns · Cyber Void</i></span>
+    </button>
+  </div>
+</div></section>
+
+<section id="heroes" class="next"><div class="wrap">
+  <h2>Выберите героя</h2>
+  <p class="sub">Три класса, и у каждого второе лицо в другом мире.</p>
+  <div class="heroes">
+    <div class="hero-card"><img class="cute-only" src="/img/art/hero-warrior-cute.webp" alt="Hamster Knight" width="617" height="560" loading="lazy"><img class="brutal-only" src="/img/art/hero-warrior-brutal.webp" alt="Iron Paladin" width="615" height="560" loading="lazy"><h3 class="cute-only">Hamster Knight</h3><h3 class="brutal-only">Iron Paladin</h3><p>Воин · Танк</p></div>
+    <div class="hero-card"><img class="cute-only" src="/img/art/hero-mage-cute.webp" alt="Candy Cat Wizard" width="626" height="560" loading="lazy"><img class="brutal-only" src="/img/art/hero-mage-brutal.webp" alt="Shadow Necromancer" width="612" height="560" loading="lazy"><h3 class="cute-only">Candy Cat Wizard</h3><h3 class="brutal-only">Shadow Necromancer</h3><p>Маг · Мощный удар</p></div>
+    <div class="hero-card"><img class="cute-only" src="/img/art/hero-rogue-cute.webp" alt="Slingshot Raccoon" width="578" height="560" loading="lazy"><img class="brutal-only" src="/img/art/hero-rogue-brutal.webp" alt="Cyber Ninja" width="631" height="560" loading="lazy"><h3 class="cute-only">Slingshot Raccoon</h3><h3 class="brutal-only">Cyber Ninja</h3><p>Разбойник · Скорость</p></div>
+  </div>
+</div></section>
+
+<section id="features" class="next"><div class="wrap">
+  <h2>Чем вы там заняты</h2>
+  <p class="sub">Бои идут сами, решения принимаете вы.</p>
+  <div class="grid">
+    <div class="card"><div class="pic"><img class="cute-only" src="/img/art/weapon-cute.webp" alt="" width="120" height="120" loading="lazy"><img class="brutal-only" src="/img/art/weapon-brutal.webp" alt="" width="120" height="120" loading="lazy"></div><div><h3>Три героя</h3><p>Воин, маг и разбойник, у каждого пассивный навык и ультимативная способность. Чем сильнее герой, тем внушительнее он выглядит.</p></div></div>
+    <div class="card"><div class="pic"><img class="cute-only" src="/img/art/ult-cute.webp" alt="" width="120" height="120" loading="lazy"><img class="brutal-only" src="/img/art/ult-brutal.webp" alt="" width="120" height="120" loading="lazy"></div><div><h3>Ульта вовремя</h3><p>Когда босс замахивается для тяжёлого удара, вовремя применённая ульта его прерывает. Упустите момент — почувствуете.</p></div></div>
+    <div class="card"><div class="pic"><img class="cute-only" src="/img/art/chest-cute.webp" alt="" width="120" height="120" loading="lazy"><img class="brutal-only" src="/img/art/chest-brutal.webp" alt="" width="120" height="120" loading="lazy"></div><div><h3>Добыча и слияние</h3><p>За каждую победу — сундук. Надевайте лучшее, объединяйте три предмета в один более редкий, остальное продавайте.</p></div></div>
+    <div class="card"><div class="pic"><img class="cute-only" src="/img/art/pet-dragon-cute.webp" alt="" width="120" height="120" loading="lazy"><img class="brutal-only" src="/img/art/pet-dragon-brutal.webp" alt="" width="120" height="120" loading="lazy"></div><div><h3>Питомцы</h3><p>Слизень, фея и дракон сражаются рядом с вами. Кормите их лакомствами, и они эволюционируют.</p></div></div>
+    <div class="card"><div class="pic"><img src="/img/art/scratch.webp" alt="" width="203" height="120" loading="lazy"></div><div><h3>Ежедневные скретч-карты</h3><p>Три карты каждый день, под одной из них главный приз. К концу недели карты становятся щедрее.</p></div></div>
+    <div class="card"><div class="pic"><img src="/img/art/coin.webp" alt="" width="120" height="120" loading="lazy"></div><div><h3>Доход, пока вас нет</h3><p>Герой продолжает сражаться до восьми часов, пока игра закрыта. Возвращайтесь и забирайте.</p></div></div>
+  </div>
+</div></section>
+
+<section id="bosses" class="next"><div class="wrap">
+  <h2>В конце кто-то ждёт</h2>
+  <p class="sub">Каждый биом заканчивается боссом. Следите за замахом.</p>
+  <div class="bosses">
+    <div class="boss"><img class="cute-only" src="/img/art/boss-cute-1.webp" alt="Teddy King" width="399" height="400" loading="lazy"><img class="brutal-only" src="/img/art/boss-brutal-1.webp" alt="Tomb Guardian" width="404" height="400" loading="lazy"><h3 class="cute-only">Teddy King</h3><p class="cute-only">Candy Meadows</p><h3 class="brutal-only">Tomb Guardian</h3><p class="brutal-only">Forgotten Crypt</p></div>
+    <div class="boss"><img class="cute-only" src="/img/art/boss-cute-2.webp" alt="Brick King" width="441" height="400" loading="lazy"><img class="brutal-only" src="/img/art/boss-brutal-2.webp" alt="Magma Dragon King" width="438" height="400" loading="lazy"><h3 class="cute-only">Brick King</h3><p class="cute-only">Toy Factory</p><h3 class="brutal-only">Magma Dragon King</h3><p class="brutal-only">Magma Caverns</p></div>
+    <div class="boss"><img class="cute-only" src="/img/art/boss-cute-3.webp" alt="Unicorn King" width="438" height="400" loading="lazy"><img class="brutal-only" src="/img/art/boss-brutal-3.webp" alt="Void Emperor" width="437" height="400" loading="lazy"><h3 class="cute-only">Unicorn King</h3><p class="cute-only">Cloud Kingdom</p><h3 class="brutal-only">Void Emperor</h3><p class="brutal-only">Cyber Void</p></div>
+  </div>
+</div></section>
+
+<section class="next"><div class="wrap">
+  <h2>Снимки экрана</h2>
+  <p class="sub">Сняты в игре в её нынешнем виде. Игра пока на английском, русский язык в работе.</p>
+  <div class="shots">
+    <img class="cute-only" src="/img/lobby-cute.jpg" alt="Мир Cute: лобби" width="720" height="1280" loading="lazy">
+    <img class="cute-only" src="/img/battle-cute.jpg" alt="Бой в Toy Factory" width="720" height="1280" loading="lazy">
+    <img class="cute-only" src="/img/boss-cute.jpg" alt="Босс Brick King" width="720" height="1280" loading="lazy">
+    <img class="brutal-only" src="/img/lobby-brutal.jpg" alt="Мир Brutal: лобби" width="720" height="1280" loading="lazy">
+    <img class="brutal-only" src="/img/battle-brutal.jpg" alt="Бой в Magma Caverns" width="720" height="1280" loading="lazy">
+    <img class="brutal-only" src="/img/boss-brutal.jpg" alt="Босс Magma Dragon King" width="720" height="1280" loading="lazy">
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <span>&copy; 2026 <a href="https://altavex.ae" rel="noopener">Altavex Technologies FZE</a>. Dual Dungeon. DebuKong — издательский бренд Altavex Technologies FZE.</span>
+  <span><a href="/ru/privacy.html">Политика конфиденциальности</a> &nbsp;·&nbsp; <a href="/ru/support.html">Поддержка</a> &nbsp;·&nbsp; <a href="mailto:info@altavex.ae">info@altavex.ae</a></span>
+</div></footer>
+<script src="/mode.js"></script>
+</body>
+</html>

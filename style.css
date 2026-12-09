@@ -1,7 +1,9 @@
 @font-face { font-family: "Lilita One"; src: url("/fonts/lilita-one.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+/* Lilita One has no Cyrillic: Russian headings fall through to Rubik ExtraBold (Cyrillic subset only). */
+@font-face { font-family: "Rubik Cyr"; src: url("/fonts/rubik-800-cyrillic.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
 
 /* Two skins, as in the game. The switch sets data-mode on <html>. */
-:root { --ink: #fff7fb; --cute: #ff5fa8; --brutal: #ff5a2e; --game: "Lilita One", "Arial Rounded MT Bold", "Trebuchet MS", sans-serif; }
+:root { --ink: #fff7fb; --cute: #ff5fa8; --brutal: #ff5a2e; --game: "Lilita One", "Rubik Cyr", "Arial Rounded MT Bold", "Trebuchet MS", sans-serif; }
 html[data-mode="cute"] { --dim: #e3cfee; --bg: #2b1245; --bg-2: #3b1a5c; --panel: #43206a; --line: #7a48a6; --accent: #ff6fb5; --accent-2: #ffd166; --glow: rgba(255, 111, 181, 0.45); --stroke: #4a1560; --link: #ffc2e0;
   --hero-art: url("/img/art/bg-cute.jpg"); --hero-veil: linear-gradient(180deg, rgba(60, 20, 90, 0.55) 0%, rgba(43, 18, 69, 0.72) 60%, #2b1245 100%); --btn: url("/img/art/button-cute.webp"); --btn-ink: #6a2e00; --btn-shadow: none; --btn-pad: 15px 38px 21px; }
 html[data-mode="brutal"] { --dim: #d7c3bd; --bg: #140a0d; --bg-2: #1f0e10; --panel: #261214; --line: #5c2a1c; --accent: #ff6a2e; --accent-2: #ffb03a; --glow: rgba(255, 90, 46, 0.45); --stroke: #2a0606; --link: #ffb89c;
@@ -75,6 +77,7 @@ h2::after { content: ""; display: block; width: 84px; height: 6px; border-radius
 .world.b b { color: #ff7a3a; }
 .world[aria-pressed="true"] { opacity: 1; border-color: var(--accent-2); box-shadow: 0 0 34px var(--glow); }
 .world[aria-pressed="true"]::after { content: "You are here"; position: absolute; top: -13px; right: 20px; padding: 2px 12px 3px; border-radius: 999px; background: var(--accent-2); color: #2a1200; font-family: var(--game); font-size: 14px; text-transform: uppercase; }
+html[lang="ru"] .world[aria-pressed="true"]::after { content: "Вы здесь"; }
 
 .heroes, .bosses { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
 .hero-card, .boss { text-align: center; padding: 22px 16px 20px; border-radius: 24px; border: 2px solid var(--line); background: radial-gradient(circle at 50% 38%, var(--glow) 0%, transparent 62%), var(--panel); }

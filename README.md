@@ -7,6 +7,7 @@ The public site of Dual Dungeon. Plain static files, no build step: GitHub Pages
 | `index.html` | Landing page. **Marketing URL** in App Store Connect, **Website** in Google Play. |
 | `support.html` | **Support URL** in App Store Connect. |
 | `privacy.html` | **Privacy Policy URL** in both stores and in the AdMob consent message. |
+| `ru/` | Russian versions of the landing page, the policy and the support page (for RuStore). Translations of the English pages: change both together. The English policy prevails. |
 | `app-ads.txt` | Authorised ad sellers (Google AdMob and Unity Ads). Must stay at the root of the domain. |
 | `CNAME` | The custom domain for GitHub Pages. |
 | `img/` | Screenshots taken from the game, the icon, the social card. |
@@ -22,7 +23,7 @@ The public site of Dual Dungeon. Plain static files, no build step: GitHub Pages
 ## Keeping it true
 
 - `privacy.html` describes what the game does today: local save, rewarded ads by AdMob and Unity Ads,
-  Apple's tracking prompt, the consent form in Europe. Change it when the game changes (analytics, accounts,
+  no tracking prompt, non-personalised ads, the consent form in Europe. Change it when the game changes (analytics, accounts,
   cloud save, another ad network), and move the effective date.
 - `app-ads.txt`: copy the current list from the Unity dashboard (Monetization > app-ads.txt) and the AdMob line
   (Apps > app-ads.txt) whenever either changes.
